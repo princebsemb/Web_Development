@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobTrack - Application Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>JobTracker</h2>
+            <p>Application Dashboard</p>
+
+            <nav>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#applications">Applications</a>
+            </nav>
+            <div class="sidebar-bottom">
+                Manage your application 
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Track your job applications at one place.</p>
+                </div>
+                <span class="profile">P</span>
+            </header>
+
+            <section class="stats" id="dashboard">
+
+                <div class="stat-card">
+                    <p>Total Applications</p>
+                    <h2 id="totalCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Applied</p>
+                    <h2 id="appliedCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Interviews</p>
+                    <h2 id="interviewCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Offers</p>
+                    <h2 id="offerCount">0</h2>
+                </div>
+
+            </section>
+
+            <section class="application-section" id="applications">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Applications</h2>
+                        <p>Manage your job application records.</p>
+                    </div>
+                </div>
+
+                <form id="jobForm">
+
+                    <input type="hidden" id="editId">
+
+                    <input
+                        type="text"
+                        id="company"
+                        placeholder="Company Name"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="position"
+                        placeholder="Job Position"
+                        required
+                    >
+
+                    <input
+                        type="datetime-local" type=""
+                        id="date"
+                        required
+                    >
+
+                    <select id="status" required>
+                        <option value="Applied">Applied</option>
+                        <option value="Interview">Interview</option>
+                        <option value="Offer">Offer</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+
+                    <button type="submit" id="submitBtn">
+                        Add Application to your list
+                    </button>
+
+                </form>
+
+                <div class="toolbar">
+
+                    <input
+                        type="search"
+                        id="search"
+                        placeholder="Search company name..."
+                    >
+
+                    <select id="filterStatus">
+                        <option value="All">Application Status</option>
+                        <option value="Applied">Applied</option>
+                        <option value="Interview">Interview</option>
+                        <option value="Offer">Offer</option>
+                        <option value="Rejected">Rejected</option>
+                    </select>
+
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Company</th>
+                                <th>Position</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="jobList"></tbody>
+                    </table>
+                </div>
+
+                <p id="emptyMessage">No applications found.</p>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

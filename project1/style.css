@@ -1,0 +1,318 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #202b3c;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #172554;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  
+}
+
+.sidebar h2 {
+    margin-bottom: 8px;
+}
+
+.sidebar p {
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.sidebar nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.sidebar nav a:hover {
+    background: #334580;
+    transition: 1.5s;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    color: #64748b;
+    margin-top: 7px;
+}
+
+.profile {
+    font-size: 28px;
+    background: white;
+    padding: 12px;
+    border-radius: 50%;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000008;
+}
+.stat-card:hover{
+    background-color: rgb(49, 49, 97);
+    translate: 5px 5px;
+    box-shadow: 2px 2px 1px 2px grey;
+}
+
+.stat-card p {
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    margin-top: 12px;
+    color: #2563eb;
+    text-align: center;
+}
+
+.application-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+    text-align: center;
+}
+
+.section-heading p {
+    color: #64748b;
+    margin-top: 8px;
+    padding: 4px;
+}
+
+#jobForm {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+   
+}
+#position{
+     background-color: #eaf0f9;
+}
+#position:hover{
+    background-color: #eaf0f9;
+   
+}
+#company:hover{
+    background-color: #0d4451;
+}
+#date{
+     background-color: #eaf0f9;
+}
+
+
+input, select, button {
+    padding: 12px;
+    border: 1px solid #37393b;
+    border-radius: 7px;
+    font-size: 14px;
+    min-width: 0;
+}
+
+#status{
+  background-color: #eaf0f9;  
+}
+#status:hover{
+    background-color: #34373c;
+    translate:-2px 2px;
+    box-shadow:0px 2px 1px 1px rgb(71, 66, 66);
+}
+
+button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+    translate: 2px 2px;
+    box-shadow: 1px -1px 2px 2px #313b54;
+}
+
+.toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+
+.toolbar input {
+    flex: 1;
+}
+.toolbar input:hover{
+    background-color: #909194;
+    
+}
+.toolbar select:hover{
+    background-color: #909194;
+    translate: -2px 2px;
+    
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th, td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+th {
+    color: #64748b;
+    background: #f8fafc;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.actions {
+    display: flex;
+    gap: 7px;
+}
+
+.edit-btn {
+    background: #0891b2;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+#emptyMessage {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #jobForm {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        margin-top: 15px;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .stat-card {
+        padding: 15px;
+    }
+
+    #jobForm {
+        grid-template-columns: 1fr;
+    }
+
+    .toolbar {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
