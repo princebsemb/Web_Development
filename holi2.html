@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Funny Happy Holi</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: Comic Sans MS, cursive;
+    overflow: hidden;
+    background: linear-gradient(45deg, #ff512f, #dd2476, #24c6dc, #f9d423);
+    background-size: 400% 400%;
+    animation: bgMove 8s infinite alternate;
+    color: white;
+}
+
+@keyframes bgMove {
+    0% {background-position: left;}
+    100% {background-position: right;}
+}
+
+h1 {
+    margin-top: 80px;
+    font-size: 45px;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-20px); }
+}
+
+p {
+    font-size: 22px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: yellow;
+    color: black;
+    font-weight: bold;
+}
+
+.color {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    animation: fall 4s linear infinite;
+}
+
+@keyframes fall {
+    from { transform: translateY(-100vh); }
+    to { transform: translateY(100vh); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>😂 Happy diwali 😂</h1>
+<p id="wish"></p>
+<p id="joke"></p>
+<button onclick="celebrate()"> diya jalao</button>
+
+<audio id="sound" src="https://www.soundjay.com/human/laugh-1.mp3"></audio>
+
+<script>
+var name = "singh shital"; // 👉 Change name here
+
+document.getElementById("wish").innerHTML =
+"Hey " + name + "! Get ready to look like a rainbow gone wrong! 🌈😂";
+
+var jokes = [
+"Warning: Mirror will laugh at you today! 🤣",
+"Today, even your crush can't recognize you! 😜",
+"Color lagao, par permanent marker mat lagana! 😂",
+"After Holi: Mom - 'Ye kaun hai?' 😆"
+];
+
+function celebrate() {
+    document.getElementById("joke").innerHTML =
+        jokes[Math.floor(Math.random() * jokes.length)];
+
+    document.getElementById("sound").play();
+
+    for (let i = 0; i < 120; i++) {
+        let color = document.createElement("div");
+        color.classList.add("color");
+        color.style.left = Math.random() * window.innerWidth + "px";
+        color.style.backgroundColor =
+            "hsl(" + Math.random() * 360 + ", 100%, 50%)";
+        color.style.animationDuration = (Math.random() * 2 + 2) + "s";
+        document.body.appendChild(color);
+
+        setTimeout(() => {
+            color.remove();
+        }, 4000);
+    }
+}
+</script>
+
+</body>
+</html>

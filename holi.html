@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Holi Special For My Crush 💖</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Comic Sans MS', cursive;
+    overflow: hidden;
+    background: linear-gradient(45deg, #ff6a88, #ff99ac, #f9d423, #24c6dc);
+    background-size: 400% 400%;
+    animation: bgMove 8s infinite alternate;
+    color: white;
+}
+
+@keyframes bgMove {
+    0% {background-position: left;}
+    100% {background-position: right;}
+}
+
+h1 {
+    margin-top: 60px;
+    font-size: 40px;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-15px); }
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 20px;
+    border: none;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    background: yellow;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#wish {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.color {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    animation: fall 4s linear infinite;
+}
+
+@keyframes fall {
+    from { transform: translateY(-100vh); }
+    to { transform: translateY(100vh); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>💖 Happy Holi My Crush 💖</h1>
+
+<input type="text" id="name" placeholder="Enter Crush Name 😍">
+<br>
+<button onclick="celebrate()">Impress Them 🎨</button>
+
+<p id="wish"></p>
+
+<audio id="music" src="https://www.soundjay.com/human/heartbeat-01.mp3"></audio>
+
+<script>
+function celebrate() {
+    var name = document.getElementById("name").value;
+    if(name === "") {
+        alert("Enter your crush name first 😜");
+        return;
+    }
+
+    var messages = [
+        "Hey " + name + ", iss Holi tumhe itna color lagaunga ki tum sirf meri hi dikho! 😘🌈",
+        name + ", tum already colorful ho… par aaj official kar dete hain! 😍🎨",
+        "Holi ke colors se zyada cute tum lagte ho " + name + "! 💕",
+        name + ", agar tum mana karoge bhi na… phir bhi pyaar se color lagaunga 😜💖"
+    ];
+
+    document.getElementById("wish").innerHTML =
+        messages[Math.floor(Math.random() * messages.length)];
+
+    document.getElementById("music").play();
+
+    for (let i = 0; i < 120; i++) {
+        let color = document.createElement("div");
+        color.classList.add("color");
+        color.style.left = Math.random() * window.innerWidth + "px";
+        color.style.backgroundColor =
+            "hsl(" + Math.random() * 360 + ", 100%, 50%)";
+        color.style.animationDuration =
+            (Math.random() * 2 + 2) + "s";
+        document.body.appendChild(color);
+
+        setTimeout(() => {
+            color.remove();
+        }, 4000);
+    }
+}
+</script>
+
+</body>
+</html>

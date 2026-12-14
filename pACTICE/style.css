@@ -1,0 +1,137 @@
+.main{
+    width: 1000px;
+    height: 570px;
+    background-color: #f44336;
+}
+.first{
+    width: 1000px;
+    height: 100px;
+    background-color:#E91E63;
+    font-size: 50px;
+    text-align: center;
+    
+
+}
+.second{
+    width: 1000px;
+    height: 40px;
+    background-color: rgb(147, 132, 133);
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+.sec1{
+    width: 200px;
+    height: 40px;
+    background-color: rgb(182, 179, 34);
+    float: left;
+}
+.sec2{
+    width: 200px;
+    height: 40px;
+    background-color: blue;
+    float: left;
+    
+}
+.sec3{
+    width: 200px;
+    height: 40px;
+    background-color: brown;
+    float: left;
+}
+.sec4{
+    width: 200px;
+    height: 40px;
+    background-color: green;
+    float: left;
+}
+.sec5{
+    width: 200px;
+    height: 40px;
+    background-color: beige;
+    float: left;
+}
+.third{
+    width: 1000px;
+    height: 200px;
+   
+}
+.third-sec1{
+    width: 250px;
+    height: 200px;
+    background-color: aqua;
+    float: left;
+    text-align: center;
+}
+.third-sec2{
+    width: 750px;
+    height: 200px;
+    background-color: aqua;
+   float: right;
+   
+}
+.third1{
+    width: 250px;
+    height: 40px;
+    background-color: rgb(160, 195, 21);
+    
+}
+.third2{
+    width: 250px;
+    height: 40px;
+    background-color: rgb(160, 195, 21);
+}
+.third3{
+    width: 250px;
+    height: 40px;
+    background-color: rgb(160, 195, 21);
+}
+.third4{
+    width: 250px;
+    height: 40px;
+    background-color: rgb(160, 195, 21);
+}
+.third5{
+    width: 250px;
+    height: 40px;
+    background-color: rgb(160, 195, 21);
+}
+.third-img{
+    width: 750px;
+    height: 200px;
+}
+.fourth{
+    width: 1000px;
+    height: 50px;
+    text-align: center;
+    background-color: blue;
+    font-size: 50px;
+    color: white;
+}
+.fifth{
+    width: 1000px;
+    height: 100px;
+    background-color: chocolate;
+}
+.fifth-sec1 img{
+    width: 330px;
+    height: 100px;
+    float: left;
+}
+.fifth-sec2 img{
+    width: 340px;
+    height: 100px;
+    float: left;
+}
+.fifth-sec3 img{
+    width: 330px;
+    height: 100px;
+}
+.sixth{
+    width: 1000px;
+    height: 50px;
+    background-color: darkgreen;
+    text-align: center;
+    font-size: 30px;
+}

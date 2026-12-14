@@ -1,0 +1,33 @@
+*{
+    margin:0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:linear-gradient(black,yellow,green);
+}
+.container{
+  background-color: lightgray;
+  padding:15px;
+  border-radius: 10px;
+  width: 60%;
+}
+.resitration{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 3px dashed red;
+}
+form .container2{
+    display: flex;
+    flex-wrap: wrap;
+}
+form .container2 .inputbox{
+    width: calc(100%/2-20px);
+}
+

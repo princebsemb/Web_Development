@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+        body{
+            height: 100%;
+            width: 100%;
+            background-color: aqua;
+        }
+        .container{
+            background-color: beige;
+            border: 2px solid black;
+            margin: 5px;
+            padding: 5px;
+            display: flex;
+            justify-content: space-around;
+            height: 50px;
+        }
+        .box{
+            padding: 10px;
+            font-weight: 600;
+
+        }
+        .nav{
+            padding: 10px;
+            display: flex;
+        }
+        .box2{
+            padding: 10px;
+        }
+        .nav-link{
+            padding-left: 20px;
+            font-weight: 600;
+
+        }
+        .nav-link:hover{
+            color: red;
+        }
+        .contact{
+            border: 2px solid black;
+            border-radius: 40px;
+            padding: 5px;
+            font-weight: 600;
+        }
+        .contact:hover{
+            color: red;
+        }
+        .whole{
+            background-color: brown;
+            margin: 10px;
+            border: 2px solid black;
+            padding: 10px;
+            justify-content:center;
+            align-items: center;
+        
+        }
+        .foot-link{
+            color: bisque;
+        }
+        .footer-container{
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <a href="#company" class="company">company</a> 
+            </div>
+            <nav class="nav">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#tutorial" class="nav-link">Tutorial</a> 
+            <a href="#practise" class="nav-link">practise</a>
+            <a href="jobs" class="nav-link">Jobs</a>
+            </nav>
+        <div class="box2">
+            <a href="contact" class="contact">
+                contact us
+            </a>
+        </div>
+    </div>
+    <div class="main">
+
+    </div>
+    <div class="whole">
+        <footer  class="whole-footer">
+            <div class="footer-container">
+    <p>&copy; 2025 Your Company. All rights reserved.</p>
+    <nav class="foot-link">
+      <a href="/about" class="footer-element">About</a> |
+      <a href="/contact" class="footer-element">Contact</a> |
+      <a href="/privacy" class="footer-element">Privacy Policy</a>
+    </nav>
+    </div>
+</footer>
+</div>
+</body>
+</html>

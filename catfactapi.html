@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cat Fact Generator</title>
+</head>
+<body>
+  <h1>Random Cat Fact</h1>
+  <p id="catFact">Click the button to get a cat fact!</p>
+  <button onclick="getCatFact()">Get Cat Fact</button>
+
+  <script>
+    function getCatFact() {
+      fetch('https://catfact.ninja/fact')
+        .then(response => response.json())
+        .then(data => {
+          document.getElementById('catFact').textContent = data.fact;
+        })
+        .catch(error => {
+          console.error('Error:', error);
+        });
+    }
+  </script>
+</body>
+</html>

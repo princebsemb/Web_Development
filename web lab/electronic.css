@@ -1,0 +1,71 @@
+*{
+    margin:0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.head{
+    background-color: rgba(114, 21, 21, 0.541);
+    display: flex;
+    height: 30px;
+    justify-content: space-around;
+}
+#search{
+    border-radius: 30px ;
+    border: 2px solid black;
+
+}
+#search:hover{
+    background-color:blue;
+}
+#logo{
+    font-size: 25px;
+}
+.nav{
+    border: 2px solid black;
+}
+.nav-item{
+    display: flex;
+    margin: 10px;
+    padding: 10px;
+}
+.box{
+    margin: 10px;
+}
+.box:hover{
+    background-color: red;
+}
+.item{
+    margin: 10px 30px;
+    display:flex ;
+}
+.elect1{
+    border: 1px solid black;
+}
+#elect1{
+    width: 200px;
+}
+#cost1{
+    text-align: center;
+    font-weight: 600;
+}
+.elect3{
+    border: 1px solid black;
+}
+#cost2{
+    text-align: center;
+}
+.elect4{
+    border: 1px solid black;
+}
+.item2{
+    margin: 10px 30px;
+    display:flex ;
+}
+.image2{
+    border: 1px solid black;
+}
+@media(min-width:600){
+    .item{
+        flex-direction: column;
+    }
+}

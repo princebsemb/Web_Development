@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student details</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            background-color: pink;
+        }
+        .main{
+            margin: 20px;
+        }
+        .head{
+            text-align: center;
+            font-size: 30px;
+        }
+        #name{
+            margin-left: 15px;
+            margin-top: 20px;
+        }
+        #reg{
+            margin-left: 15px;
+            margin-top: 10px;
+            width: 340px;
+        }
+        #dob{
+            margin-top: 10px;
+            width: 345px;
+            margin-left: 15px;
+        }
+        #email{
+            margin-left: 35px;
+            margin-top: 10px;
+            width: 340px;
+        }
+        .dept{
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        #check{
+            margin-left: 20px;
+        }
+        #course{
+            margin-top: 10px;
+            width: 400px;
+            margin-left: 40px;
+        }
+        #address{
+            margin-top: 50px;
+            height: 100px;
+            width: 400px;
+            margin-left: 40px;
+        }
+        #submit{
+            margin-top: 10px;
+           margin-left: 300px;
+        }
+        #submit:hover{
+            background-color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <form action="">
+        <div class="main">
+            <div class="head">
+                student details
+            </div>
+            
+            <label for="name" id="name">Enter name:</label>
+            <input type="text" id="name" placeholder="first name"> <span> <input type="text" placeholder="last name"></span>
+            <br>
+            <label for="reg" id="reg">Restration no.:</label>
+            <input type="text" id="reg">
+            <br>
+            <label for="dob" id="dob">Date of Birth:</label>
+            <input type="date" id="dob">
+            <br>
+            <label for="email" id="email">Email Id:
+            </label>
+            <input type="text" id="email">
+            <br>
+            <div class="dept">
+            <label for="check">Department:</label>
+            <input type="checkbox" name="dept" id="check"><span>cse</span><input type="checkbox" id="check"><span>ece</span>
+            <input type="checkbox" id="check"><span>civil</span><input type="checkbox" id="check" ><span>mech</span><input type="checkbox" id="check"><span>ai</span><input type="checkbox" id="check" ><span>EE</span>
+            <br>
+            <label for="course">Course:</label>
+            <select name="course" id="course">
+                <option value="cse">cse</option>
+                <option value="ece">ece</option>
+                <option value="Ai">Ai</option>
+                <option value="civi">civil</option>
+                <option value="ee">EE</option>
+                <option value="mech">mech</option>
+            </select>
+            <br>
+            <div class="ads">
+            <label for="address" id="add">address:
+            </label>
+            <textarea name="" id="address"></textarea>
+            </div>
+            <br>
+            <input type="submit" id="submit" value="register">
+            </div>
+        </div>
+    </form>
+</body>
+</html>

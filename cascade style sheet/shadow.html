@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+            --primary-color:red;
+            --custom-width:350px;
+        }
+        .container{
+            background-color: aqua;
+            height: 650px;
+            border: 2px solid black;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .box{
+            background-color:var(--primary-color);
+            width: var(--custom-width);
+            height: 200px;
+            border: 2px solid black;
+            margin: 5px;
+            padding: 5px;
+            /*box-shadow: 10px 10px red;*/
+            /*box-shadow: 40px -40px red;*/
+            /*box-shadow: 10px 10px 20px red;*/
+            /*box-shadow: 10px 10px 20px 15px red;*/
+            /*box-shadow:inset 10px 10px red;*/
+
+        }
+        #head1{
+            /*text-shadow:2px 2px 1px white ;*/
+            /*text-shadow:yellow 2px 3px 2px ;*/
+            text-shadow: 12px 13px;
+            text-shadow: 2px 3px white;
+        }
+    </style>
+</head>
+<body>
+     <div class="container">
+        <div class="box">
+            <h1 id="head1">welcome to code help</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. At id qui, ipsam omnis sint voluptate fugit, reprehenderit inventore blanditiis labore vel asperiores magni ab autem?</p>
+        </div>
+     </div>
+</body>
+</html>
